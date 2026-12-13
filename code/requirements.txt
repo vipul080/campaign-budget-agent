@@ -1,0 +1,10 @@
+# core (deterministic engine, evaluator, tests)
+pydantic>=2.5,<3
+pytest>=8
+# optional model providers; the default local provider (Ollama) needs no SDK
+google-genai>=1.0
+anthropic>=0.40
+# optional: RAM figures in the local-model benchmark
+psutil>=5.9
+# Apple-silicon/any-OS ffmpeg for video frames (used when no working ffmpeg is on PATH)
+imageio-ffmpeg==0.8.2   # pinned: video frame sheets are rebuilt byte for byte from this build

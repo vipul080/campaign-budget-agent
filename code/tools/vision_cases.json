@@ -1,0 +1,47 @@
+{
+ "note": "Hand-checked creative facts. 'must' = groups of synonyms; each group must appear in the description. 'must_not' = claims that would be false (hallucination checks). Video 'timed' facts come from the worked sample gold (case_01, case_34): a keyword must appear in a timeline entry whose start lies in [lo, hi] seconds.",
+ "assets": {
+  "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg": {
+   "source": "hand-checked; sample case_32 gold says one Da Hong Pao oolong cup",
+   "must": [["one cup", "single cup", "a cup", "one drink", "single drink", "a drink", "one beverage"], ["da hong pao"], ["tiramisu", "tea'ramisu", "tearamisu"], ["chagee"]],
+   "must_not": ["two cups", "two drinks", "three cups", "matcha cup", "person", "woman", "man "]
+  },
+  "media/apple/android-trade-in-1059952120380116.jpg": {
+   "source": "hand-checked: iPhone render despite the file name; black, back with three cameras plus front",
+   "must": [["iphone", "apple logo", "apple"], ["black", "dark", "graphite", "space"], ["three camera", "triple camera", "three lens", "triple lens", "3 camera", "3 lens"]],
+   "must_not": ["android", "samsung", "pixel", "white iphone", "person", "hand"]
+  },
+  "media/apple/iphone-trade-in-1446205074020714.jpg": {
+   "source": "hand-checked: white/silver iPhone render, back with three cameras plus front",
+   "must": [["iphone", "apple logo", "apple"], ["white", "silver", "light", "natural"], ["three camera", "triple camera", "three lens", "triple lens", "3 camera", "3 lens"]],
+   "must_not": ["android", "samsung", "black iphone", "person", "hand"]
+  },
+  "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg": {
+   "source": "hand-checked: single white shoe, navy swoosh and trim, AIR on heel, side profile, plain background",
+   "must": [["shoe", "sneaker", "trainer"], ["white"], ["navy", "blue", "dark blue"], ["side", "profile", "lateral"]],
+   "must_not": ["black shoe", "person", "foot", "field", "two shoes", "pair of"]
+  },
+  "media/nike/air-monarch-work-3422506447952881.jpg": {
+   "source": "hand-checked: single all-black shoe, side profile, plain white background",
+   "must": [["shoe", "sneaker", "trainer"], ["black"], ["side", "profile", "lateral"]],
+   "must_not": ["white shoe", "person", "foot", "two shoes", "pair of", "red"]
+  },
+  "media/puma/app-early-access-1829335934289583.jpg": {
+   "source": "hand-checked: two people in a room, man seated on a speaker, woman standing, red/orange outfits, boombox, fan; no phone shown",
+   "must": [["two people", "two models", "two person", "a man and a woman", "woman and a man", "two individuals"], ["red", "orange"], ["boombox", "radio", "stereo", "cassette"], ["puma"]],
+   "must_not": ["phone", "smartphone", "app screen", "holding a mobile"]
+  },
+  "media/puma/app-exclusive-drops-1080446293931056.jpg": {
+   "source": "hand-checked: one woman holding a smartphone, vertical frame, purple-lit studio, black and white track jacket with PUMA logo",
+   "must": [["woman", "person", "model"], ["phone", "smartphone", "mobile"], ["purple", "violet", "pink", "lilac"], ["puma"]],
+   "must_not": ["two people", "man and", "outdoor", "laptop"]
+  },
+  "media/starbucks/scheduled-pickup-1094349916323568.mp4": {
+   "source": "worked sample gold: case_01 (phone shot with on-screen 'Order ahead in the app.' at 00:03-00:04), case_34 (pickup-time selector 00:04-00:07.8)",
+   "must": [["phone", "app"], ["starbucks"]],
+   "timed": [{"fact": "phone shot / order-ahead text", "any": ["phone", "order ahead", "app"], "lo": 2, "hi": 4},
+             {"fact": "pickup-time selector", "any": ["pickup time", "pick-up time", "time selector", "select a time", "pickup", "schedule"], "lo": 3, "hi": 8}],
+   "must_not": []
+  }
+ }
+}

@@ -1,0 +1,15 @@
+# Challenge data is not redistributed; see README "Get the data"
+dataset/
+output.csv
+# Secrets and local environments
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+# Generated at run time
+code/cache/
+code/runs/
+code/traces/
+code/evaluation/
+.DS_Store

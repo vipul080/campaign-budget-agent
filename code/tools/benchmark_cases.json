@@ -1,0 +1,19 @@
+{
+  "_note": "Hand-verified expected allocations (ad, scope, usd). Labels were worked out by reading the question and evidence; 'why' records the reasoning.",
+  "cases": {
+    "case_43": {"expect": [["ad_41", "scope_333", 160]], "why": "min 9 outcomes; both qualify; ad_41 cheaper, cap 160"},
+    "case_54": {"expect": [["ad_41", "scope_336", 150]], "why": "one indivisible block; floor(150/1453.08*108)=11 beats 7"},
+    "case_36": {"expect": [["ad_09", "scope_1379", 125]], "why": "$22x280 vs $25x224 on equal spend"},
+    "case_596": {"expect": [["ad_41", "scope_162", 160]], "why": "challenger arm pools an ineligible delivery; eligible cells favour ad_41"},
+    "case_82": {"expect": [["ad_135", "scope_1381", 72], ["ad_136", "scope_1382", 38]], "why": "shared cap $110 effective 2026-10-05"},
+    "case_293": {"expect": [["ad_13", "scope_291", 60], ["ad_12", "scope_292", 60]], "why": "standalone pair: 20 orders, combined 4/40 = 10%"},
+    "case_442": {"expect": [["ad_13", "scope_293", 42], ["ad_12", "scope_294", 58]], "why": "12% per-market cap rules out Seattle standalone; bundle 17 orders"},
+    "case_61": {"expect": [["ad_64", "scope_1087", 140]], "why": "requires football-season first-session explainer"},
+    "case_64": {"expect": [["ad_132", "scope_1089", 120]], "why": "requires views-without-conversions creative"},
+    "case_132": {"expect": [["ad_09", "scope_1127", 125]], "why": "requires Apple Watch close-up"},
+    "case_157": {"expect": [["ad_98", "scope_1141", 130]], "why": "requires first-app-order browsing wording; ad_98 copy says browse and place first app order"},
+    "case_171": {"expect": [["ad_68", "scope_1151", 145]], "why": "requires weekend retailer availability video"},
+    "case_599": {"expect": [["ad_58", "scope_1358", 135]], "why": "requires calendar-first proof with no checklist; ad_61 copy has a checklist"},
+    "case_55": {"expect": [["ad_47", "scope_338", 60]], "why": "ad_46 settled at zero; ad_47 capped at 60"}
+  }
+}
